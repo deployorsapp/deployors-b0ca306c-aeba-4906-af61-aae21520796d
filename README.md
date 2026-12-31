@@ -19,13 +19,13 @@
 - `styles/home-hero.css`
 - `styles/home-features.css`
 - `styles/home-templates.css`
-- `styles/home-ai.css`
 - `styles/home-integrations.css`
 - `styles/home-pricing.css`
 - `styles/home-steps.css`
 - `styles/home-faq.css`
 - `styles/home-contact.css`
 - `styles/screens-login-signup.css`
+- `styles/modal.css`
 - `styles/footer.css`
 - `styles/responsive.css`
 - `styles/animations.css`
@@ -34,8 +34,8 @@
 ## ملفات التفاعل
 
 - `scripts/navigation.js`
-- `scripts/animations.js`
 - `scripts/color-picker.js`
+- `scripts/template-preview.js`
 - `scripts/forms.js`
 - `scripts/deployors-media.js`
 

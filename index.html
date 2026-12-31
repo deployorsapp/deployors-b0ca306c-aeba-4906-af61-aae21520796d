@@ -13,13 +13,13 @@
 <link rel="stylesheet" href="styles/home-hero.css">
 <link rel="stylesheet" href="styles/home-features.css">
 <link rel="stylesheet" href="styles/home-templates.css">
-<link rel="stylesheet" href="styles/home-ai.css">
 <link rel="stylesheet" href="styles/home-integrations.css">
 <link rel="stylesheet" href="styles/home-pricing.css">
 <link rel="stylesheet" href="styles/home-steps.css">
 <link rel="stylesheet" href="styles/home-faq.css">
 <link rel="stylesheet" href="styles/home-contact.css">
 <link rel="stylesheet" href="styles/screens-login-signup.css">
+<link rel="stylesheet" href="styles/modal.css">
 <link rel="stylesheet" href="styles/footer.css">
 <link rel="stylesheet" href="styles/responsive.css">
 <link rel="stylesheet" href="styles/animations.css">
@@ -44,8 +44,7 @@
       <a href="#home">الرئيسية</a>
       <a href="#features">المميزات</a>
       <a href="#templates">القوالب</a>
-      <a href="#pricing">الباقات والأسعار</a>
-      <a href="#ai">أدوات الذكاء الاصطناعي</a>
+      <a href="#pricing">الباقات</a>
       <a href="#contact">تواصل معنا</a>
       <a href="#" data-view-link="login" class="mobile-only-link">تسجيل الدخول</a>
     </nav>
@@ -68,7 +67,7 @@
       <div class="container">
         <p class="pf-badge"><i></i>الجيل الجديد لمنصات التجارة الإلكترونية</p>
         <h1>كل ما تحتاجه لتبدأ تجارتك الإلكترونية <em>في مكان واحد.</em></h1>
-        <p class="lead">مع متاجرك، أنشئ متجرك الإلكتروني بسهولة، وأدر منتجاتك وطلباتك، واستفد من أدوات الذكاء الاصطناعي لتنمية تجارتك.</p>
+        <p class="lead">مع متاجرك، أنشئ متجرك الإلكتروني بسهولة، وأدر منتجاتك وطلباتك، وحوّل الزوار إلى عملاء دائمين.</p>
         <div class="pf-actions">
           <a class="btn btn-primary" href="#" data-view-link="signup">ابدأ إنشاء متجرك</a>
           <a class="btn btn-ghost" href="#features">اكتشف المميزات</a>
@@ -261,6 +260,7 @@
             <div class="pf-template-body">
               <h3>متجر الأزياء</h3>
               <p>واجهة أنيقة مع فلاتر للمقاسات والألوان</p>
+              <button class="btn btn-ghost" data-template-preview="fashion">معاينة القالب</button>
             </div>
           </article>
           <article class="pf-template-card">
@@ -271,6 +271,7 @@
             <div class="pf-template-body">
               <h3>متجر الإلكترونيات</h3>
               <p>تصميم تقني سريع مع بطاقات مواصفات واضحة</p>
+              <button class="btn btn-ghost" data-template-preview="electronics">معاينة القالب</button>
             </div>
           </article>
           <article class="pf-template-card">
@@ -281,6 +282,7 @@
             <div class="pf-template-body">
               <h3>متجر العطور</h3>
               <p>أجواء فاخرة وخلفيات داكنة جذابة</p>
+              <button class="btn btn-ghost" data-template-preview="perfume">معاينة القالب</button>
             </div>
           </article>
           <article class="pf-template-card">
@@ -291,6 +293,7 @@
             <div class="pf-template-body">
               <h3>متجر مستحضرات التجميل</h3>
               <p>ألوان ناعمة وإبراز للمكونات الفعالة</p>
+              <button class="btn btn-ghost" data-template-preview="cosmetics">معاينة القالب</button>
             </div>
           </article>
           <article class="pf-template-card">
@@ -301,6 +304,7 @@
             <div class="pf-template-body">
               <h3>متجر الأغذية</h3>
               <p>عرض شهي مع تقسيمات للفئات والتوصيل السريع</p>
+              <button class="btn btn-ghost" data-template-preview="food">معاينة القالب</button>
             </div>
           </article>
           <article class="pf-template-card">
@@ -311,24 +315,9 @@
             <div class="pf-template-body">
               <h3>متجر المنتجات المنزلية</h3>
               <p>تصميم دافئ وعملي مع مجموعات متناسقة</p>
+              <button class="btn btn-ghost" data-template-preview="home">معاينة القالب</button>
             </div>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- AI Tools -->
-    <section id="ai" class="dots-bg">
-      <span class="signature-slash" style="bottom:6%;inset-inline-end:4%;width:min(300px,28%)"></span>
-      <div class="container">
-        <p class="eyebrow"><mark>أدوات ذكاء اصطناعي</mark></p>
-        <h2>ذكاء اصطناعي يساعدك على بناء تجارتك.</h2>
-        <div class="pf-ai-grid">
-          <article class="pf-ai-card"><span class="pf-ai-icon"><i data-icon="sparkles" aria-hidden="true"></i></span><h3>إنشاء شعار المتجر</h3><p>ولّد شعارًا فريدًا يعكس هوية علامتك التجارية.</p></article>
-          <article class="pf-ai-card"><span class="pf-ai-icon"><i data-icon="image" aria-hidden="true"></i></span><h3>توليد صور المنتجات</h3><p>صور احترافية عالية الجودة لمنتجاتك بضغطة زر.</p></article>
-          <article class="pf-ai-card"><span class="pf-ai-icon"><i data-icon="pen-tool" aria-hidden="true"></i></span><h3>كتابة وصف المنتجات</h3><p>أوصاف تسويقية جذابة ومحسّنة للبحث.</p></article>
-          <article class="pf-ai-card"><span class="pf-ai-icon"><i data-icon="wand-sparkles" aria-hidden="true"></i></span><h3>إنشاء التصاميم الإعلانية</h3><p>تصاميم إعلانات جاهزة للنشر على المنصات.</p></article>
-          <article class="pf-ai-card"><span class="pf-ai-icon"><i data-icon="message-square" aria-hidden="true"></i></span><h3>كتابة المحتوى التسويقي</h3><p>نصوص تسويقية وإعلانات تصل لعملائك.</p></article>
         </div>
       </div>
     </section>
@@ -443,7 +432,6 @@
           <details class="faq-item"><summary>كيف أنشئ متجري الإلكتروني؟ <i data-icon="plus" aria-hidden="true"></i></summary><div class="answer">سجّل حسابك التاجر، اختر قالبًا، خصص الهوية، أضف منتجاتك وفعّل الدفع لتصبح جاهزًا للبيع.</div></details>
           <details class="faq-item"><summary>هل القوالب قابلة للتخصيص بالكامل؟ <i data-icon="plus" aria-hidden="true"></i></summary><div class="answer">نعم، يمكنك تغيير الألوان والخطوط وتنسيق الأقسام من لوحة تحكمك دون أي برمجة.</div></details>
           <details class="faq-item"><summary>هل توجد اشتراكات؟ <i data-icon="plus" aria-hidden="true"></i></summary><div class="answer">تبدأ بخطة مجانية، وتوجد باقات مدفوعة بمزايا متقدمة يمكنك تعديل أسعارها من لوحة الإدارة.</div></details>
-          <details class="faq-item"><summary>كيف تساعدني أدوات الذكاء الاصطناعي؟ <i data-icon="plus" aria-hidden="true"></i></summary><div class="answer">تولّد شعارات وصورًا ومنتجات وأوصافًا تسويقية توفّر وقتك وجهدك.</div></details>
           <details class="faq-item"><summary>ما طرق الدفع المتاحة؟ <i data-icon="plus" aria-hidden="true"></i></summary><div class="answer">تدعم المنصة ربط بوابات دفع محلية وعالمية مثل مدى و STC Pay و Apple Pay.</div></details>
         </div>
       </div>
@@ -509,6 +497,14 @@
       </div>
     </section>
   </div>
+
+  <!-- نافذة معاينة القالب -->
+  <div class="template-modal" data-modal hidden>
+    <div class="template-modal-inner">
+      <button class="modal-close" data-modal-close aria-label="إغلاق">×</button>
+      <div class="modal-content" data-modal-content></div>
+    </div>
+  </div>
 </main>
 
 <footer class="site-footer">
@@ -555,7 +551,6 @@
         <ul class="footer-links">
           <li><a href="#" data-view-link="signup">أنشئ متجرك</a></li>
           <li><a href="#" data-view-link="login">تسجيل الدخول</a></li>
-          <li><a href="#ai">أدوات الذكاء</a></li>
         </ul>
       </div>
     </div>
@@ -569,8 +564,8 @@
 <div data-admin-panel data-admin-kit hidden data-domain="marketplace" data-brand="متاجرك | Matajerak" data-orders-label="طلبات انضمام التجار" data-order-label="طلب انضمام" data-catalog-label="المتاجر" data-item-label="متجر" data-people-label="التجار" data-person-label="التاجر" data-catalog="catalog_items" data-no-price></div>
 
 <script src="scripts/navigation.js"></script>
-<script src="scripts/animations.js"></script>
 <script src="scripts/color-picker.js"></script>
+<script src="scripts/template-preview.js"></script>
 <script src="scripts/forms.js"></script>
 </body>
 </html>
