@@ -1,0 +1,4 @@
+
+.pf-payment-brands{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:.4rem}
+.pf-payment-brands span{display:inline-flex;align-items:center;justify-content:center;min-width:82px;height:56px;padding:.6rem .9rem;border:1px solid var(--line);border-radius:16px;background:var(--surface);transition:transform .2s,border-color .2s}
+.pf-payment-brands span:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--accent) 30%,var(--line))}

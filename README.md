@@ -20,6 +20,7 @@
 - `styles/home-features.css`
 - `styles/home-templates.css`
 - `styles/home-integrations.css`
+- `styles/payment-brands.css`
 - `styles/home-pricing.css`
 - `styles/home-steps.css`
 - `styles/home-faq.css`
