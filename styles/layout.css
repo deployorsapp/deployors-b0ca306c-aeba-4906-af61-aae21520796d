@@ -10,7 +10,8 @@ header.site{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);backgrou
 .main-nav a{display:inline-flex;align-items:center;gap:.35rem;padding:.5rem .8rem;border-radius:999px;font-size:.9rem;font-weight:500;color:var(--text);transition:background .2s,color .2s}
 .main-nav a:hover{background:var(--surface)}
 .main-nav a[role="button"]{cursor:pointer}
-.header-actions{display:flex;align-items:center;gap:.6rem}
+.header-actions{display:flex;align-items:center;gap:.45rem}
+.header-actions .btn{padding:.55rem 1.1rem;font-size:.87rem;min-height:40px}
 .theme-toggle{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--text);transition:background .2s}
 .theme-toggle:hover{background:var(--surface)}
 .menu-toggle{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--text)}
