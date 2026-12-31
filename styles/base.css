@@ -1,0 +1,13 @@
+
+.container{width:min(1160px,100% - 2*var(--space));margin-inline:auto}
+section{padding-block:var(--section)}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.02em}
+.lead{font-size:clamp(1rem,1.6vw,1.2rem);color:var(--muted);max-width:56ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.85rem 1.5rem;border-radius:999px;border:1px solid transparent;font:inherit;font-weight:600;transition:transform .2s,box-shadow .2s,background .2s,color .2s;min-height:44px}
+.btn-primary{background:var(--accent);color:var(--accent-ink)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px color-mix(in srgb,var(--accent) 60%,transparent)}
+.btn-ghost{border-color:var(--line);background:transparent;color:var(--text)}
+.btn-ghost:hover{background:var(--surface);border-color:color-mix(in srgb,var(--accent) 30%,var(--line))}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:color-mix(in srgb,var(--accent) 30%,var(--line))}
+.hidden{display:none!important}

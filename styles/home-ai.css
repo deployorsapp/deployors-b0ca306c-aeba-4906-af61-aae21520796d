@@ -1,0 +1,9 @@
+
+.pf-ai-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1.1rem;margin-top:2.2rem}
+.pf-ai-card{display:grid;align-content:start;gap:.75rem;padding:1.5rem;border:1px solid var(--line);border-radius:calc(var(--radius)+4px);background:var(--bg);transition:transform .25s,box-shadow .25s}
+.pf-ai-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.pf-ai-icon{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,var(--accent) 12%,var(--surface));color:var(--accent);font-size:1.4rem}
+.pf-ai-card h3{font-size:1.05rem}
+.pf-ai-card p{color:var(--muted);font-size:.85rem}
+@media(max-width:900px){.pf-ai-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.pf-ai-grid{grid-template-columns:1fr}}

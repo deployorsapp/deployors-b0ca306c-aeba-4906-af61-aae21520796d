@@ -1,0 +1,5 @@
+
+.signature-slash{position:absolute;width:min(380px,60%);height:3px;background:linear-gradient(90deg,transparent,var(--accent),var(--accent-2),transparent);transform:rotate(-24deg);opacity:.5;pointer-events:none}
+.dots-bg{position:relative}
+.dots-bg::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,color-mix(in srgb,var(--text) 7%,transparent) 1px,transparent 1px);background-size:26px 26px;mask-image:radial-gradient(circle at 50% 30%,black,transparent 80%);pointer-events:none}
+.eyebrow mark{background:color-mix(in srgb,var(--accent) 15%,transparent);color:var(--accent);border-radius:6px;padding:.1rem .4rem}

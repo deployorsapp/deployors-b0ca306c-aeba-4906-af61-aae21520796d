@@ -1,0 +1,3 @@
+
+@keyframes float-slow{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.float-slow{animation:float-slow 6s ease-in-out infinite}

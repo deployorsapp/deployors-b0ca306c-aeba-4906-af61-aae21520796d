@@ -1,0 +1,8 @@
+
+.faq-list{display:grid;gap:1rem;margin-top:2rem;max-width:800px;margin-inline:auto}
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);background:var(--bg);overflow:hidden}
+.faq-item summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.1rem 1.4rem;cursor:pointer;font-weight:600;list-style:none}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary i{font-size:1.2rem;transition:transform .2s}
+.faq-item[open] summary i{transform:rotate(45deg)}
+.faq-item .answer{padding:0 1.4rem 1.3rem;color:var(--muted);font-size:.95rem}
