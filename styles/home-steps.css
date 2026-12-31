@@ -1,6 +1,6 @@
 
 .dp-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem;margin-top:2.5rem;list-style:none;padding:0}
-.dp-step{position:relative;display:grid;align-content:start;gap:1rem;padding:1.5rem;border:1px solid var(--line);border-radius:calc(var(--radius)+4px);background:var(--bg)}
+.dp-step{position:relative;display:grid;align-content:start;gap:1rem;padding:1.5rem;border:1px solid var(--line);border-radius:calc(var(--radius)+4px);background:var(--bg);word-break:break-word}
 .dp-step-head{display:flex;align-items:center;justify-content:space-between}
 .dp-step-num{font-size:2.5rem;font-weight:800;color:color-mix(in srgb,var(--accent) 20%,transparent);line-height:1}
 .dp-step-body h3{font-family:var(--font-heading);font-size:1.2rem;margin-bottom:.4rem}

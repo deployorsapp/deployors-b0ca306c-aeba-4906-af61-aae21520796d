@@ -5,7 +5,7 @@
 .pf-billing-toggle button span{font-size:.72rem;padding:.12rem .5rem;border-radius:999px;background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent)}
 .pf-billing-toggle .is-on{background:var(--bg);color:var(--text);box-shadow:0 6px 18px -8px rgba(15,23,42,.2)}
 .pf-plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;margin-top:2.2rem;text-align:start;align-items:stretch}
-.pf-plan{position:relative;display:grid;align-content:start;gap:.85rem;padding:1.85rem;border:1px solid var(--line);border-radius:calc(var(--radius)+6px);background:var(--bg);box-shadow:0 2px 6px rgba(15,23,42,.04)}
+.pf-plan{position:relative;display:grid;align-content:start;gap:.85rem;padding:1.85rem;border:1px solid var(--line);border-radius:calc(var(--radius)+6px);background:var(--bg);box-shadow:0 2px 6px rgba(15,23,42,.04);word-break:break-word}
 .pf-plan-featured{border:2px solid var(--accent);box-shadow:0 28px 60px -26px color-mix(in srgb,var(--accent) 45%,rgba(15,23,42,.25));background:linear-gradient(180deg,color-mix(in srgb,var(--accent) 6%,var(--bg)),var(--bg))}
 .pf-plan em{position:absolute;top:-.85rem;inset-inline-start:1.5rem;font-style:normal;font-size:.76rem;font-weight:700;padding:.25rem .8rem;border-radius:999px;background:var(--accent);color:var(--accent-ink)}
 .pf-plan small{color:var(--muted);font-weight:600}
